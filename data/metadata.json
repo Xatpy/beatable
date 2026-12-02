@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T15:30:04.638Z",
+  "generatedAt": "2026-12-02T02:12:24.151Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1208,
-  "matchedCount": 516,
+  "totalCatalogCount": 1202,
+  "matchedCount": 510,
   "freshMatchCount": 0,
-  "cachedMatchCount": 516,
+  "cachedMatchCount": 510,
   "derivedMatchCount": 0,
   "unmatchedCount": 692,
   "serviceCounts": {
@@ -20,8 +20,8 @@
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 564,
-      "matchedTitles": 350
+      "totalTitles": 558,
+      "matchedTitles": 344
     }
   },
   "catalogTypeCounts": {
@@ -32,8 +32,8 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1029,
-      "matchedTitles": 505
+      "totalTitles": 1023,
+      "matchedTitles": 499
     },
     "Ubisoft+ Classics": {
       "catalogType": "Ubisoft+ Classics",
@@ -813,11 +813,6 @@
       "catalogTypes": "Game Catalog"
     },
     {
-      "service": "Xbox Game Pass",
-      "title": "DreamWorks Gabby’s Dollhouse: Ready to Party",
-      "catalogTypes": "Game Catalog"
-    },
-    {
       "service": "PlayStation Plus",
       "title": "Dropship: United Peace Force",
       "catalogTypes": "Classics Catalog"
@@ -1294,6 +1289,11 @@
     },
     {
       "service": "Xbox Game Pass",
+      "title": "Hela: of Mice & Magic",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
       "title": "Hell is Us",
       "catalogTypes": "Game Catalog"
     },
@@ -1516,11 +1516,6 @@
       "service": "PlayStation Plus",
       "title": "Key of Heaven",
       "catalogTypes": "Classics Catalog"
-    },
-    {
-      "service": "Xbox Game Pass",
-      "title": "KILL IT WITH FIRE! 2",
-      "catalogTypes": "Game Catalog"
     },
     {
       "service": "PlayStation Plus",
@@ -2968,6 +2963,11 @@
       "catalogTypes": "Game Catalog"
     },
     {
+      "service": "Xbox Game Pass",
+      "title": "The Outlast Trials",
+      "catalogTypes": "Game Catalog"
+    },
+    {
       "service": "PlayStation Plus",
       "title": "The Pedestrian",
       "catalogTypes": "Game Catalog"
@@ -3508,5 +3508,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 113
+  "durationSeconds": 121
 }
