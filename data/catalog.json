@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "product": "Beatable",
-  "version": "20261202T021224Z",
-  "generatedAt": "2026-12-02T02:12:24.151Z",
+  "version": "20261204T064331Z",
+  "generatedAt": "2026-12-04T06:43:31.437Z",
   "games": [
     {
       "name": "War Thunder",
@@ -1138,7 +1138,7 @@
       "gameplayMain": "36.3",
       "gameplayMainExtra": "114.6",
       "gameplayCompletionist": "308.3",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1214/4240708e955c460e92bcaa1f453f1e50567f29fce6636431.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png",
       "hltbId": "57416",
       "hltbName": "Fallout 76",
       "productId": "UP1003-PPSA30932_00-PROJECTSYMES0000",
@@ -3746,25 +3746,6 @@
       "hltbName": "Prey",
       "productId": "BQMVWCMB8P59",
       "productUrl": ""
-    },
-    {
-      "name": "Dead Island 2",
-      "service": "PlayStation Plus",
-      "serviceKey": "playstation-plus",
-      "catalogTypes": "Monthly Games",
-      "tier": "Essential/Extra/Premium",
-      "platforms": "PS5 | PS4",
-      "releaseDate": "2023-04-21T04:00:00Z",
-      "streamingSupported": "true",
-      "reviewScore": "74",
-      "gameplayMain": "16.2",
-      "gameplayMainExtra": "26.7",
-      "gameplayCompletionist": "39.2",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202208/1012/V6WJkRhfNIQ3ePfAmrLSfGng.png",
-      "hltbId": "21273",
-      "hltbName": "Dead Island 2",
-      "productId": "UP2047-PPSA03098_00-DI2MAINSIEAPS500",
-      "productUrl": "https://store.playstation.com/en-us/concept/201061"
     },
     {
       "name": "Dead Island 2",
@@ -8078,25 +8059,6 @@
       "hltbName": "Lonely Mountains Downhill",
       "productId": "UP5180-CUSA15961_00-0000000000000000",
       "productUrl": "https://store.playstation.com/en-us/concept/234290"
-    },
-    {
-      "name": "Monster Train 2",
-      "service": "PlayStation Plus",
-      "serviceKey": "playstation-plus",
-      "catalogTypes": "Monthly Games",
-      "tier": "Essential/Extra/Premium",
-      "platforms": "PS5",
-      "releaseDate": "2025-05-21T14:00:00Z",
-      "streamingSupported": "false",
-      "reviewScore": "81",
-      "gameplayMain": "5.4",
-      "gameplayMainExtra": "37.8",
-      "gameplayCompletionist": "134.1",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1815/3ea7456f6925d14bd479d7b9bd251be1575e0e5fc37ad88d.png",
-      "hltbId": "164271",
-      "hltbName": "Monster Train 2",
-      "productId": "EP8909-PPSA25758_00-0047300101977880",
-      "productUrl": "https://store.playstation.com/en-us/concept/10012399"
     },
     {
       "name": "Brotato",

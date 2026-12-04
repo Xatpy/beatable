@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-02T02:12:24.151Z",
+  "generatedAt": "2026-12-04T06:43:31.437Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1202,
-  "matchedCount": 510,
+  "totalCatalogCount": 1204,
+  "matchedCount": 508,
   "freshMatchCount": 0,
-  "cachedMatchCount": 510,
+  "cachedMatchCount": 508,
   "derivedMatchCount": 0,
-  "unmatchedCount": 692,
+  "unmatchedCount": 696,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
       "serviceKey": "playstation-plus",
       "totalTitles": 644,
-      "matchedTitles": 166
+      "matchedTitles": 164
     },
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 558,
+      "totalTitles": 560,
       "matchedTitles": 344
     }
   },
@@ -32,18 +32,18 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1023,
+      "totalTitles": 1025,
       "matchedTitles": 499
+    },
+    "Monthly Games": {
+      "catalogType": "Monthly Games",
+      "totalTitles": 3,
+      "matchedTitles": 0
     },
     "Ubisoft+ Classics": {
       "catalogType": "Ubisoft+ Classics",
       "totalTitles": 69,
       "matchedTitles": 52
-    },
-    "Monthly Games": {
-      "catalogType": "Monthly Games",
-      "totalTitles": 3,
-      "matchedTitles": 2
     }
   },
   "unmatchedTitles": [
@@ -106,6 +106,11 @@
       "service": "PlayStation Plus",
       "title": "Alone in the Dark: The New Nightmare (2001)",
       "catalogTypes": "Classics Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
+      "title": "Amnesia: The Bunker",
+      "catalogTypes": "Monthly Games"
     },
     {
       "service": "Xbox Game Pass",
@@ -175,6 +180,11 @@
     {
       "service": "PlayStation Plus",
       "title": "Aragami",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "ARC Raiders",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -799,6 +809,11 @@
     },
     {
       "service": "PlayStation Plus",
+      "title": "DRAGON BALL XENOVERSE 2 PS4 & PS5",
+      "catalogTypes": "Monthly Games"
+    },
+    {
+      "service": "PlayStation Plus",
       "title": "DRAGON QUEST III HD-2D Remake",
       "catalogTypes": "Game Catalog"
     },
@@ -1156,6 +1171,11 @@
       "service": "PlayStation Plus",
       "title": "FREEDOM WARS Remastered PS4 & PS5",
       "catalogTypes": "Classics Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "FreeStyle Football 2",
+      "catalogTypes": "Game Catalog"
     },
     {
       "service": "Xbox Game Pass",
@@ -3114,11 +3134,6 @@
     },
     {
       "service": "PlayStation Plus",
-      "title": "Tomb Raider IV-VI Remastered PS4 & PS5",
-      "catalogTypes": "Monthly Games"
-    },
-    {
-      "service": "PlayStation Plus",
       "title": "Tomb Raider: Anniversary PS4 & PS5",
       "catalogTypes": "Classics Catalog"
     },
@@ -3136,6 +3151,11 @@
       "service": "Xbox Game Pass",
       "title": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
       "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
+      "title": "Tony Hawk's™ Pro Skater™ 3 + 4 - Cross-Gen Edition",
+      "catalogTypes": "Monthly Games"
     },
     {
       "service": "PlayStation Plus",
@@ -3508,5 +3528,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 121
+  "durationSeconds": 116
 }
