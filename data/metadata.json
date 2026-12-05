@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-04T06:43:31.437Z",
+  "generatedAt": "2026-12-05T15:32:42.525Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1204,
+  "totalCatalogCount": 1205,
   "matchedCount": 508,
   "freshMatchCount": 0,
   "cachedMatchCount": 508,
   "derivedMatchCount": 0,
-  "unmatchedCount": 696,
+  "unmatchedCount": 697,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
@@ -20,7 +20,7 @@
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 560,
+      "totalTitles": 561,
       "matchedTitles": 344
     }
   },
@@ -32,7 +32,7 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1025,
+      "totalTitles": 1026,
       "matchedTitles": 499
     },
     "Monthly Games": {
@@ -55,6 +55,11 @@
     {
       "service": "Xbox Game Pass",
       "title": "A Game About Digging A Hole™",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "A Game About Digging A Hole™ Together",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -1174,7 +1179,7 @@
     },
     {
       "service": "Xbox Game Pass",
-      "title": "FreeStyle Football 2",
+      "title": "FreeStyle Football 2 - Standard Edition",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -3528,5 +3533,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 116
+  "durationSeconds": 93
 }

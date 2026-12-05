@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "product": "Beatable",
   "baseUrl": "https://xatpy.github.io/beatable/",
-  "version": "20261204T064331Z",
-  "generatedAt": "2026-12-04T06:43:31.437Z",
-  "datasetUrl": "https://xatpy.github.io/beatable/data/catalogs/catalog-20261204T064331Z.json",
+  "version": "20261205T153242Z",
+  "generatedAt": "2026-12-05T15:32:42.525Z",
+  "datasetUrl": "https://xatpy.github.io/beatable/data/catalogs/catalog-20261205T153242Z.json",
   "currentUrl": "https://xatpy.github.io/beatable/data/catalog.json",
   "manifestUrl": "https://xatpy.github.io/beatable/data/catalog-manifest.json",
-  "datasetPath": "data/catalogs/catalog-20261204T064331Z.json",
+  "datasetPath": "data/catalogs/catalog-20261205T153242Z.json",
   "currentPath": "data/catalog.json",
   "manifestPath": "data/catalog-manifest.json",
-  "sha256": "8467d6d25f4617465917607a3d001fa8ae1d5000c71a2c84e2764a1f15546712",
+  "sha256": "bc7a7dcbade214c04e1e5ae8586c56749fb1281206be84469f65036b65d33c05",
   "sizeBytes": 368669,
   "matchedCount": 508,
-  "totalCatalogCount": 1204
+  "totalCatalogCount": 1205
 }
