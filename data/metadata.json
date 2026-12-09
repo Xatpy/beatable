@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T19:08:46.219Z",
+  "generatedAt": "2026-12-09T20:47:39.857Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1205,
+  "totalCatalogCount": 1207,
   "matchedCount": 508,
   "freshMatchCount": 0,
   "cachedMatchCount": 508,
   "derivedMatchCount": 0,
-  "unmatchedCount": 697,
+  "unmatchedCount": 699,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
@@ -20,7 +20,7 @@
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 561,
+      "totalTitles": 563,
       "matchedTitles": 344
     }
   },
@@ -32,7 +32,7 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1026,
+      "totalTitles": 1028,
       "matchedTitles": 499
     },
     "Monthly Games": {
@@ -2933,6 +2933,11 @@
       "catalogTypes": "Game Catalog"
     },
     {
+      "service": "Xbox Game Pass",
+      "title": "The Grinch 2: Saving Christmas",
+      "catalogTypes": "Game Catalog"
+    },
+    {
       "service": "PlayStation Plus",
       "title": "The Invincible",
       "catalogTypes": "Game Catalog"
@@ -3000,6 +3005,11 @@
     {
       "service": "Xbox Game Pass",
       "title": "The Planet Crafter",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "The Precinct",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -3533,5 +3543,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 111
+  "durationSeconds": 118
 }
