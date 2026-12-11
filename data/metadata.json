@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-09T20:47:39.857Z",
+  "generatedAt": "2026-12-11T23:21:53.950Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1207,
-  "matchedCount": 508,
+  "totalCatalogCount": 1212,
+  "matchedCount": 509,
   "freshMatchCount": 0,
-  "cachedMatchCount": 508,
+  "cachedMatchCount": 509,
   "derivedMatchCount": 0,
-  "unmatchedCount": 699,
+  "unmatchedCount": 703,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
       "serviceKey": "playstation-plus",
-      "totalTitles": 644,
-      "matchedTitles": 164
+      "totalTitles": 645,
+      "matchedTitles": 165
     },
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 563,
+      "totalTitles": 567,
       "matchedTitles": 344
     }
   },
@@ -32,8 +32,8 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1028,
-      "matchedTitles": 499
+      "totalTitles": 1033,
+      "matchedTitles": 500
     },
     "Monthly Games": {
       "catalogType": "Monthly Games",
@@ -341,6 +341,21 @@
       "service": "PlayStation Plus",
       "title": "BEYOND: Two Souls™",
       "catalogTypes": "Classics Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "BioShock 2: Legacy Edition",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "BioShock Infinite: Legacy Edition",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "BioShock: Legacy Edition",
+      "catalogTypes": "Game Catalog"
     },
     {
       "service": "PlayStation Plus",
@@ -2464,6 +2479,11 @@
     },
     {
       "service": "Xbox Game Pass",
+      "title": "Schedule I (Game Preview)",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
       "title": "Scramble Knights Online (Game Preview)",
       "catalogTypes": "Game Catalog"
     },
@@ -3543,5 +3563,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 118
+  "durationSeconds": 119
 }

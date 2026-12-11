@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "product": "Beatable",
-  "version": "20261209T204739Z",
-  "generatedAt": "2026-12-09T20:47:39.857Z",
+  "version": "20261211T232153Z",
+  "generatedAt": "2026-12-11T23:21:53.950Z",
   "games": [
     {
       "name": "War Thunder",
@@ -625,7 +625,7 @@
       "gameplayMain": "47.6",
       "gameplayMainExtra": "115.8",
       "gameplayCompletionist": "315.2",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.48463.65958767407690020.98622844-3c98-4c9a-8967-6c15ee09f981.adf3db9a-a0f7-4d86-a27c-37393190d7e8",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.59702.65958767407690020.c0f7064f-3dc4-44c1-9837-958c058c8066.a539fb4c-c27e-4711-86e3-7d6b8916ffaa",
       "hltbId": "22766",
       "hltbName": "Brawlhalla",
       "productId": "C3B1V55CDL0C",
@@ -2910,6 +2910,25 @@
       "hltbName": "Avowed",
       "productId": "9MSVPJCHHRPR",
       "productUrl": ""
+    },
+    {
+      "name": "The Alters",
+      "service": "PlayStation Plus",
+      "serviceKey": "playstation-plus",
+      "catalogTypes": "Game Catalog",
+      "tier": "Extra/Premium",
+      "platforms": "PS5",
+      "releaseDate": "2025-06-13T12:00:00Z",
+      "streamingSupported": "true",
+      "reviewScore": "84",
+      "gameplayMain": "19.5",
+      "gameplayMainExtra": "24.9",
+      "gameplayCompletionist": "49.9",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202502/2515/ed6ddbde049f0d584a91e8a55720f780c1fee09fd73ad210.png",
+      "hltbId": "109255",
+      "hltbName": "The Alters",
+      "productId": "EP4361-PPSA16033_00-0158231446437401",
+      "productUrl": "https://store.playstation.com/en-us/concept/10008217"
     },
     {
       "name": "Watch Dogs 2",
