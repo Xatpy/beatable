@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-13T21:25:56.935Z",
+  "generatedAt": "2026-12-16T02:16:26.118Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1212,
+  "totalCatalogCount": 1215,
   "matchedCount": 509,
   "freshMatchCount": 0,
   "cachedMatchCount": 509,
   "derivedMatchCount": 0,
-  "unmatchedCount": 703,
+  "unmatchedCount": 706,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
       "serviceKey": "playstation-plus",
-      "totalTitles": 645,
+      "totalTitles": 647,
       "matchedTitles": 165
     },
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 567,
+      "totalTitles": 568,
       "matchedTitles": 344
     }
   },
   "catalogTypeCounts": {
     "Classics Catalog": {
       "catalogType": "Classics Catalog",
-      "totalTitles": 176,
+      "totalTitles": 178,
       "matchedTitles": 9
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1033,
+      "totalTitles": 1034,
       "matchedTitles": 500
     },
     "Monthly Games": {
@@ -805,6 +805,11 @@
     {
       "service": "Xbox Game Pass",
       "title": "Dodo Duckie",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "Doki Doki Literature Club Plus!",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -2314,6 +2319,11 @@
     },
     {
       "service": "PlayStation Plus",
+      "title": "Ratchet & Clank™",
+      "catalogTypes": "Classics Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
       "title": "ReadySet Heroes",
       "catalogTypes": "Game Catalog"
     },
@@ -2931,6 +2941,11 @@
       "service": "PlayStation Plus",
       "title": "Tetris® Effect: Connected",
       "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
+      "title": "Tetris® Forever",
+      "catalogTypes": "Classics Catalog"
     },
     {
       "service": "PlayStation Plus",
@@ -3563,5 +3578,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 123
+  "durationSeconds": 130
 }
