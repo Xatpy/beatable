@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-16T02:16:26.118Z",
+  "generatedAt": "2026-12-17T12:56:38.036Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1215,
-  "matchedCount": 509,
+  "totalCatalogCount": 1210,
+  "matchedCount": 504,
   "freshMatchCount": 0,
-  "cachedMatchCount": 509,
+  "cachedMatchCount": 504,
   "derivedMatchCount": 0,
   "unmatchedCount": 706,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
       "serviceKey": "playstation-plus",
-      "totalTitles": 647,
-      "matchedTitles": 165
+      "totalTitles": 646,
+      "matchedTitles": 164
     },
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 568,
-      "matchedTitles": 344
+      "totalTitles": 564,
+      "matchedTitles": 340
     }
   },
   "catalogTypeCounts": {
@@ -32,8 +32,8 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1034,
-      "matchedTitles": 500
+      "totalTitles": 1029,
+      "matchedTitles": 495
     },
     "Monthly Games": {
       "catalogType": "Monthly Games",
@@ -51,11 +51,6 @@
       "service": "PlayStation Plus",
       "title": "2Xtreme",
       "catalogTypes": "Classics Catalog"
-    },
-    {
-      "service": "Xbox Game Pass",
-      "title": "A Game About Digging A Hole™",
-      "catalogTypes": "Game Catalog"
     },
     {
       "service": "Xbox Game Pass",
@@ -240,6 +235,11 @@
     {
       "service": "PlayStation Plus",
       "title": "Assetto Corsa Competizione",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
+      "title": "ASTRO BOT",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -654,11 +654,6 @@
     },
     {
       "service": "PlayStation Plus",
-      "title": "Dark Rose Valkyrie",
-      "catalogTypes": "Game Catalog"
-    },
-    {
-      "service": "PlayStation Plus",
       "title": "Darkest Dungeon II PS4 & PS5",
       "catalogTypes": "Game Catalog"
     },
@@ -813,6 +808,16 @@
       "catalogTypes": "Game Catalog"
     },
     {
+      "service": "Xbox Game Pass",
+      "title": "DOOM Eternal: The Ancient Gods - Part One",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "Xbox Game Pass",
+      "title": "DOOM Eternal: The Ancient Gods - Part Two",
+      "catalogTypes": "Game Catalog"
+    },
+    {
       "service": "PlayStation Plus",
       "title": "DOOM II (Classic)",
       "catalogTypes": "Classics Catalog"
@@ -885,6 +890,11 @@
     {
       "service": "PlayStation Plus",
       "title": "DYNASTY WARRIORS 9",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
+      "title": "DYNASTY WARRIORS: ORIGINS",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -1046,11 +1056,6 @@
       "service": "PlayStation Plus",
       "title": "Everybody's Golf 2 (PS1)",
       "catalogTypes": "Classics Catalog"
-    },
-    {
-      "service": "PlayStation Plus",
-      "title": "Fade to Silence",
-      "catalogTypes": "Game Catalog"
     },
     {
       "service": "PlayStation Plus",
@@ -1759,6 +1764,11 @@
     },
     {
       "service": "Xbox Game Pass",
+      "title": "Mass Effect™ Legendary Edition",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
       "title": "Mass Effect™ Legendary Edition",
       "catalogTypes": "Game Catalog"
     },
@@ -2619,11 +2629,6 @@
     },
     {
       "service": "PlayStation Plus",
-      "title": "Somerville",
-      "catalogTypes": "Game Catalog"
-    },
-    {
-      "service": "PlayStation Plus",
       "title": "SONIC X SHADOW GENERATIONS PS4 & PS5",
       "catalogTypes": "Game Catalog"
     },
@@ -2835,11 +2840,6 @@
     {
       "service": "PlayStation Plus",
       "title": "Syberia - The World Before",
-      "catalogTypes": "Game Catalog"
-    },
-    {
-      "service": "Xbox Game Pass",
-      "title": "Symphonia 𝄞",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -3578,5 +3578,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 130
+  "durationSeconds": 116
 }
