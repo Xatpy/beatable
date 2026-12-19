@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-17T12:56:38.036Z",
+  "generatedAt": "2026-12-19T11:58:30.840Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1210,
-  "matchedCount": 504,
+  "totalCatalogCount": 1209,
+  "matchedCount": 503,
   "freshMatchCount": 0,
-  "cachedMatchCount": 504,
+  "cachedMatchCount": 503,
   "derivedMatchCount": 0,
   "unmatchedCount": 706,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
       "serviceKey": "playstation-plus",
-      "totalTitles": 646,
-      "matchedTitles": 164
+      "totalTitles": 645,
+      "matchedTitles": 163
     },
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
@@ -32,8 +32,8 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1029,
-      "matchedTitles": 495
+      "totalTitles": 1028,
+      "matchedTitles": 494
     },
     "Monthly Games": {
       "catalogType": "Monthly Games",
@@ -584,7 +584,7 @@
     },
     {
       "service": "PlayStation Plus",
-      "title": "CONSCRIPT",
+      "title": "CONSCRIPT: Director's Cut",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -3578,5 +3578,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 116
+  "durationSeconds": 128
 }

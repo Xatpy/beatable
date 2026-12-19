@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "product": "Beatable",
-  "version": "20261217T125638Z",
-  "generatedAt": "2026-12-17T12:56:38.036Z",
+  "version": "20261219T115830Z",
+  "generatedAt": "2026-12-19T11:58:30.840Z",
   "games": [
     {
       "name": "War Thunder",
@@ -1974,7 +1974,7 @@
       "gameplayMain": "25.4",
       "gameplayMainExtra": "51.1",
       "gameplayCompletionist": "69.5",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/2101/0367df8de23c764cf34cb0295eedf887da7e751f9ab5a2fd.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1618/31321e6a70e76a1ad0071f869211b722467c7c953ed4bba5.png",
       "hltbId": "42182",
       "hltbName": "Astroneer",
       "productId": "UP2467-PPSA27622_00-ASTRONEER0000000",
@@ -9066,25 +9066,6 @@
       "hltbName": "Eagle Flight",
       "productId": "UP0001-CUSA04900_00-EAGLEFLIGHTGAME0",
       "productUrl": "https://store.playstation.com/en-us/concept/216171"
-    },
-    {
-      "name": "Power Rangers: Battle For The Grid",
-      "service": "PlayStation Plus",
-      "serviceKey": "playstation-plus",
-      "catalogTypes": "Game Catalog",
-      "tier": "Extra/Premium",
-      "platforms": "PS4",
-      "releaseDate": "2019-04-02T04:00:00Z",
-      "streamingSupported": "false",
-      "reviewScore": "",
-      "gameplayMain": "2.5",
-      "gameplayMainExtra": "6",
-      "gameplayCompletionist": "0",
-      "imageUrl": "https://image.api.playstation.com/cdn/UP4827/CUSA15145_00/8SF61SoBSGvTqxFB9uqgjdvBKnlipoPE.png",
-      "hltbId": "65929",
-      "hltbName": "Power Rangers Battle for the Grid",
-      "productId": "UP4827-CUSA15145_00-BATTLEFORTHEGRID",
-      "productUrl": "https://store.playstation.com/en-us/concept/233468"
     },
     {
       "name": "The Gardens Between",
