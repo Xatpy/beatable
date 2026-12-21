@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:58:30.840Z",
+  "generatedAt": "2026-12-21T15:02:40.959Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
@@ -3578,5 +3578,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 128
+  "durationSeconds": 119
 }
