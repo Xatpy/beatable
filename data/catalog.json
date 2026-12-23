@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "product": "Beatable",
-  "version": "20261221T150240Z",
-  "generatedAt": "2026-12-21T15:02:40.959Z",
+  "version": "20261223T134026Z",
+  "generatedAt": "2026-12-23T13:40:26.038Z",
   "games": [
     {
       "name": "War Thunder",
@@ -2012,7 +2012,7 @@
       "gameplayMain": "25.4",
       "gameplayMainExtra": "51.1",
       "gameplayCompletionist": "69.5",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.64849.13510798887933723.57e43f19-4066-429e-b1a2-caea56e427b4.860c35a4-ccbf-413e-9574-1c7c8826d6c6",
+      "imageUrl": "https://store-images.s-microsoft.com/image/apps.53459.13510798887933723.df9403cc-2025-46e1-bd0e-b7ffb3472b71.f090b459-c0a9-41a1-917c-e45a87421cf4",
       "hltbId": "42182",
       "hltbName": "Astroneer",
       "productId": "9NBLGGH43KZB",
@@ -8800,6 +8800,25 @@
       "hltbName": "FBC: Firebreak",
       "productId": "EP5291-PPSA25944_00-064838567952FBCF",
       "productUrl": "https://store.playstation.com/en-us/concept/10012303"
+    },
+    {
+      "name": "MARVEL Cosmic Invasion",
+      "service": "PlayStation Plus",
+      "serviceKey": "playstation-plus",
+      "catalogTypes": "Game Catalog",
+      "tier": "Extra/Premium",
+      "platforms": "PS4 | PS5",
+      "releaseDate": "2025-12-01T16:00:00Z",
+      "streamingSupported": "true",
+      "reviewScore": "74",
+      "gameplayMain": "3.5",
+      "gameplayMainExtra": "5.5",
+      "gameplayCompletionist": "10.7",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/542f13adf581e38321a86470764dbc0ac1b157ed80e1f8b5.png",
+      "hltbId": "165834",
+      "hltbName": "Marvel Cosmic Invasion",
+      "productId": "EP1470-PPSA29629_00-MARVELADOTEMUPS5",
+      "productUrl": "https://store.playstation.com/en-us/concept/10012545"
     },
     {
       "name": "Brews & Bastards",

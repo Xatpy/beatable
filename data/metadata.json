@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-21T15:02:40.959Z",
+  "generatedAt": "2026-12-23T13:40:26.038Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1209,
-  "matchedCount": 503,
+  "totalCatalogCount": 1212,
+  "matchedCount": 504,
   "freshMatchCount": 0,
-  "cachedMatchCount": 503,
+  "cachedMatchCount": 504,
   "derivedMatchCount": 0,
-  "unmatchedCount": 706,
+  "unmatchedCount": 708,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
       "serviceKey": "playstation-plus",
-      "totalTitles": 645,
-      "matchedTitles": 163
+      "totalTitles": 648,
+      "matchedTitles": 164
     },
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
@@ -32,8 +32,8 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1028,
-      "matchedTitles": 494
+      "totalTitles": 1031,
+      "matchedTitles": 495
     },
     "Monthly Games": {
       "catalogType": "Monthly Games",
@@ -1664,6 +1664,11 @@
     },
     {
       "service": "PlayStation Plus",
+      "title": "LEGO® Party!",
+      "catalogTypes": "Game Catalog"
+    },
+    {
+      "service": "PlayStation Plus",
       "title": "LEGO® The Hobbit™",
       "catalogTypes": "Game Catalog"
     },
@@ -2878,6 +2883,11 @@
       "catalogTypes": "Game Catalog"
     },
     {
+      "service": "PlayStation Plus",
+      "title": "Tales of the Shire: A The Lord of The Rings™ Game",
+      "catalogTypes": "Game Catalog"
+    },
+    {
       "service": "Xbox Game Pass",
       "title": "Tamashika",
       "catalogTypes": "Game Catalog"
@@ -3578,5 +3588,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 119
+  "durationSeconds": 109
 }
