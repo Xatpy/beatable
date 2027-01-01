@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "product": "Beatable",
-  "version": "20261231T142609Z",
-  "generatedAt": "2026-12-31T14:26:09.785Z",
+  "version": "20270101T145443Z",
+  "generatedAt": "2027-01-01T14:54:43.231Z",
   "games": [
     {
       "name": "War Thunder",
@@ -1525,25 +1525,6 @@
       "productUrl": ""
     },
     {
-      "name": "Visions of Mana",
-      "service": "Xbox Game Pass",
-      "serviceKey": "xbox-game-pass",
-      "catalogTypes": "Game Catalog",
-      "tier": "Ultimate/PC/Console",
-      "platforms": "PC | Xbox",
-      "releaseDate": "",
-      "streamingSupported": "",
-      "reviewScore": "77",
-      "gameplayMain": "29.6",
-      "gameplayMainExtra": "42.7",
-      "gameplayCompletionist": "52.1",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.38896.13682791436862455.fd616451-bc9e-4d12-b724-a0f613e579be.fe3a70bd-8551-4fcf-8593-232ee1006745",
-      "hltbId": "141839",
-      "hltbName": "Visions of Mana",
-      "productId": "9NJ5WV40PD08",
-      "productUrl": ""
-    },
-    {
       "name": "The Bard's Tale Trilogy",
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
@@ -2817,25 +2798,6 @@
       "productUrl": ""
     },
     {
-      "name": "TRIALS of MANA",
-      "service": "Xbox Game Pass",
-      "serviceKey": "xbox-game-pass",
-      "catalogTypes": "Game Catalog",
-      "tier": "Ultimate/PC/Console",
-      "platforms": "PC | Xbox",
-      "releaseDate": "",
-      "streamingSupported": "",
-      "reviewScore": "76",
-      "gameplayMain": "20.4",
-      "gameplayMainExtra": "26.7",
-      "gameplayCompletionist": "43.5",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.34753.13622716626834505.51a4c546-2c71-4cf1-810d-52c49148a319.12cbfb9b-74d9-424e-88ad-52e9eaa29e24",
-      "hltbId": "68244",
-      "hltbName": "Trials of Mana",
-      "productId": "9NHMR19TS1M0",
-      "productUrl": ""
-    },
-    {
       "name": "The Talos Principle 2",
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
@@ -3406,25 +3368,6 @@
       "productUrl": ""
     },
     {
-      "name": "Legend of Mana",
-      "service": "Xbox Game Pass",
-      "serviceKey": "xbox-game-pass",
-      "catalogTypes": "Game Catalog",
-      "tier": "Ultimate/PC/Console",
-      "platforms": "PC | Xbox",
-      "releaseDate": "",
-      "streamingSupported": "",
-      "reviewScore": "74",
-      "gameplayMain": "17.7",
-      "gameplayMainExtra": "24.4",
-      "gameplayCompletionist": "44.7",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.16688.14556235508309133.ebb6dc1c-004f-4bb2-8ce7-f545c53b97d2.bab2a1d5-8514-4e62-bcc7-043af5211f78",
-      "hltbId": "5230",
-      "hltbName": "Legend of Mana",
-      "productId": "9P2S2QVRB97N",
-      "productUrl": ""
-    },
-    {
       "name": "Trials Rising",
       "service": "PlayStation Plus",
       "serviceKey": "playstation-plus",
@@ -3955,25 +3898,6 @@
       "hltbName": "LEGO City Undercover",
       "productId": "UP1018-CUSA06549_00-LEGOCITYUNDERCOV",
       "productUrl": "https://store.playstation.com/en-us/concept/224875"
-    },
-    {
-      "name": "FINAL FANTASY",
-      "service": "Xbox Game Pass",
-      "serviceKey": "xbox-game-pass",
-      "catalogTypes": "Game Catalog",
-      "tier": "Ultimate/PC/Console",
-      "platforms": "PC | Xbox",
-      "releaseDate": "",
-      "streamingSupported": "",
-      "reviewScore": "72",
-      "gameplayMain": "15.3",
-      "gameplayMainExtra": "17.3",
-      "gameplayCompletionist": "18.3",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.1297.14497225432838110.c9bc6313-59b0-4390-ab1e-e37d38dd231a.a3629331-43b4-4e38-8b8e-4edb20d76f93",
-      "hltbId": "3480",
-      "hltbName": "Final Fantasy",
-      "productId": "9P20JCF7BV93",
-      "productUrl": ""
     },
     {
       "name": "The Evil Within",
@@ -4638,25 +4562,6 @@
       "hltbId": "3314",
       "hltbName": "Fable II",
       "productId": "C2WKJJ9F5936",
-      "productUrl": ""
-    },
-    {
-      "name": "House Flipper",
-      "service": "Xbox Game Pass",
-      "serviceKey": "xbox-game-pass",
-      "catalogTypes": "Game Catalog",
-      "tier": "Ultimate/PC/Console",
-      "platforms": "PC | Xbox",
-      "releaseDate": "",
-      "streamingSupported": "",
-      "reviewScore": "71",
-      "gameplayMain": "13.2",
-      "gameplayMainExtra": "27.8",
-      "gameplayCompletionist": "48.6",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.46741.13518543789452586.33e180bb-4f0b-4a39-b1c8-cde6206c1eb3.63c679bb-4c3c-42c4-81bf-e3b3666a61b6",
-      "hltbId": "56524",
-      "hltbName": "House Flipper",
-      "productId": "9NBFGKQLMV33",
       "productUrl": ""
     },
     {
@@ -8346,25 +8251,6 @@
       "productUrl": ""
     },
     {
-      "name": "Nickelodeon All-Star Brawl 2",
-      "service": "Xbox Game Pass",
-      "serviceKey": "xbox-game-pass",
-      "catalogTypes": "Game Catalog",
-      "tier": "Ultimate/PC/Console",
-      "platforms": "PC | Xbox",
-      "releaseDate": "",
-      "streamingSupported": "",
-      "reviewScore": "61",
-      "gameplayMain": "4.6",
-      "gameplayMainExtra": "7.7",
-      "gameplayCompletionist": "19.8",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.29212.14288058754217024.34c1b6b9-953f-418c-9ab0-c1ebd8ce9cbc.bc41e6ef-5fee-4474-8404-54acf0fa5a42",
-      "hltbId": "132131",
-      "hltbName": "Nickelodeon All-Star Brawl 2",
-      "productId": "9PN0LC4CNLPT",
-      "productUrl": ""
-    },
-    {
       "name": "The Cave",
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
@@ -8819,25 +8705,6 @@
       "hltbName": "Marvel Cosmic Invasion",
       "productId": "EP1470-PPSA29629_00-MARVELADOTEMUPS5",
       "productUrl": "https://store.playstation.com/en-us/concept/10012545"
-    },
-    {
-      "name": "Brews & Bastards",
-      "service": "Xbox Game Pass",
-      "serviceKey": "xbox-game-pass",
-      "catalogTypes": "Game Catalog",
-      "tier": "Ultimate/PC/Console",
-      "platforms": "PC | Xbox",
-      "releaseDate": "",
-      "streamingSupported": "",
-      "reviewScore": "70",
-      "gameplayMain": "3.5",
-      "gameplayMainExtra": "",
-      "gameplayCompletionist": "",
-      "imageUrl": "https://store-images.s-microsoft.com/image/apps.46399.14323689942358177.144c1934-2a56-47eb-9968-ede6fa4c4027.3fe1f34a-830d-4716-9069-b56b234af99e",
-      "hltbId": "180316",
-      "hltbName": "Brews & Bastards",
-      "productId": "9PPR10S4JNLV",
-      "productUrl": ""
     },
     {
       "name": "FBC: Firebreak",

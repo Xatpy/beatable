@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T14:26:09.785Z",
+  "generatedAt": "2027-01-01T14:54:43.231Z",
   "market": "US",
   "language": "en-us",
   "playstationLocale": "en-us",
   "hltbLiveEnabled": true,
-  "totalCatalogCount": 1212,
-  "matchedCount": 504,
+  "totalCatalogCount": 1204,
+  "matchedCount": 497,
   "freshMatchCount": 0,
-  "cachedMatchCount": 504,
+  "cachedMatchCount": 497,
   "derivedMatchCount": 0,
-  "unmatchedCount": 708,
+  "unmatchedCount": 707,
   "serviceCounts": {
     "playstation-plus": {
       "service": "PlayStation Plus",
@@ -20,8 +20,8 @@
     "xbox-game-pass": {
       "service": "Xbox Game Pass",
       "serviceKey": "xbox-game-pass",
-      "totalTitles": 564,
-      "matchedTitles": 340
+      "totalTitles": 556,
+      "matchedTitles": 333
     }
   },
   "catalogTypeCounts": {
@@ -32,8 +32,8 @@
     },
     "Game Catalog": {
       "catalogType": "Game Catalog",
-      "totalTitles": 1031,
-      "matchedTitles": 495
+      "totalTitles": 1023,
+      "matchedTitles": 488
     },
     "Monthly Games": {
       "catalogType": "Monthly Games",
@@ -195,11 +195,6 @@
     {
       "service": "PlayStation Plus",
       "title": "Arcade Paradise PS4™ & PS5™",
-      "catalogTypes": "Game Catalog"
-    },
-    {
-      "service": "Xbox Game Pass",
-      "title": "Arkheron (Game Preview)",
       "catalogTypes": "Game Catalog"
     },
     {
@@ -3588,5 +3583,5 @@
       "catalogTypes": "Game Catalog"
     }
   ],
-  "durationSeconds": 118
+  "durationSeconds": 115
 }
